@@ -1,0 +1,25 @@
+Model: alexnet
+Model: alexnet
+Test Loss: 0.6729
+Test Accuracy: 78.26%
+Precision: 0.7855
+Recall: 0.7826
+F1-score: 0.7825
+Parameters: 8970122
+              precision    recall  f1-score   support
+
+    airplane       0.72      0.85      0.78      1000
+  automobile       0.91      0.88      0.89      1000
+        bird       0.74      0.68      0.71      1000
+         cat       0.61      0.63      0.62      1000
+        deer       0.82      0.72      0.76      1000
+         dog       0.70      0.69      0.69      1000
+        frog       0.77      0.87      0.82      1000
+       horse       0.85      0.79      0.82      1000
+        ship       0.85      0.88      0.87      1000
+       truck       0.88      0.84      0.86      1000
+
+    accuracy                           0.78     10000
+   macro avg       0.79      0.78      0.78     10000
+weighted avg       0.79      0.78      0.78     10000
+

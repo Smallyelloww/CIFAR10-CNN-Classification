@@ -1,0 +1,9 @@
+{
+    "model": "alexnet",
+    "test_loss": 0.6729380950927735,
+    "test_acc": 0.7826,
+    "precision": 0.7854792269656904,
+    "recall": 0.7826,
+    "f1_score": 0.782544388669314,
+    "parameters": 8970122
+}

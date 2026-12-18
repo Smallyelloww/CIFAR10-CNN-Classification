@@ -1,0 +1,25 @@
+Model: Lenet
+Model: Lenet
+Test Loss: 0.8343
+Test Accuracy: 71.05%
+Precision: 0.7096
+Recall: 0.7105
+F1-score: 0.7075
+Parameters: 62028
+              precision    recall  f1-score   support
+
+    airplane       0.73      0.76      0.74      1000
+  automobile       0.84      0.84      0.84      1000
+        bird       0.68      0.52      0.59      1000
+         cat       0.55      0.49      0.52      1000
+        deer       0.61      0.72      0.66      1000
+         dog       0.66      0.59      0.62      1000
+        frog       0.74      0.80      0.77      1000
+       horse       0.68      0.80      0.74      1000
+        ship       0.81      0.81      0.81      1000
+       truck       0.79      0.79      0.79      1000
+
+    accuracy                           0.71     10000
+   macro avg       0.71      0.71      0.71     10000
+weighted avg       0.71      0.71      0.71     10000
+

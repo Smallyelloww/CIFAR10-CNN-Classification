@@ -1,0 +1,25 @@
+Model: googlenet
+Model: googlenet
+Test Loss: 0.5078
+Test Accuracy: 84.21%
+Precision: 0.8427
+Recall: 0.8421
+F1-score: 0.8412
+Parameters: 5976122
+              precision    recall  f1-score   support
+
+    airplane       0.81      0.89      0.85      1000
+  automobile       0.94      0.92      0.93      1000
+        bird       0.74      0.81      0.77      1000
+         cat       0.76      0.63      0.69      1000
+        deer       0.84      0.79      0.81      1000
+         dog       0.77      0.78      0.77      1000
+        frog       0.89      0.87      0.88      1000
+       horse       0.85      0.90      0.87      1000
+        ship       0.93      0.90      0.91      1000
+       truck       0.91      0.92      0.92      1000
+
+    accuracy                           0.84     10000
+   macro avg       0.84      0.84      0.84     10000
+weighted avg       0.84      0.84      0.84     10000
+
